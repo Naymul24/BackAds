@@ -1,0 +1,113 @@
+body {
+    background-color: #011024;
+    max-width: 1024px;
+    margin: 0 auto;
+}
+
+/* Default Styles for Fonts */
+h1 {
+    font-family: 'Fjalla One', sans-serif;
+    color: white;
+    font-size: 4.2rem;
+}
+
+h2 {
+    font-family: 'Fjalla One', sans-serif;
+    color: white;
+    font-size: 2.7rem;
+}
+
+h3 {
+    font-family: 'Fjalla One', sans-serif;
+    color: white;
+    font-size: 2rem;
+}
+
+h4 {
+    font-family: 'Fjalla One', sans-serif;
+    color: white;
+    font-size: 1.5rem;
+}
+
+h5 {
+    font-family: 'Unbounded', sans-serif;
+    color: white;
+    font-size: 1rem;
+}
+
+p {
+    font-family: 'Unbounded', sans-serif;
+    font-size: 0.90rem;
+    color: white;
+    font-weight: lighter;
+    line-height: 2rem;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-family: 'Unbounded', sans-serif;
+    font-size: 0.8rem;
+}
+
+table {
+    width: 1024px;
+    margin-top: 50px;
+}
+
+.package {
+    width: 260px;
+}
+
+.band {
+    height: 230px;
+    background-color: #2C82F7;
+}
+
+th {
+    font-family: 'Fjalla One', sans-serif;
+    color: white;
+    font-size: 1.5rem;
+    padding: 5px;
+}
+
+td {
+    font-family: 'Unbounded', sans-serif;
+    font-size: 0.90rem;
+    color: white;
+    font-weight: lighter;
+    line-height: 2rem;
+    text-align: center;
+}
+
+td p {
+    width: 250px;
+    margin: 0 auto;
+}
+
+.price-table {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.first-row {
+    background-color: #2C82F7;
+}
+
+.main-row {
+    background-color: black;
+}
+
+
+
+.back-button {
+    text-align: right;
+    padding: 30px 10px 20px 0;
+}
+
+.back-button a {
+    border: 1px solid white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 0.7rem;
+}
